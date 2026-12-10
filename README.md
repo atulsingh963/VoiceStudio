@@ -1,3 +1,38 @@
+## About this fork
+
+Based on [VoiceStudio](https://github.com/debpalash/VoiceStudio) by debpalash. Modified and extended for [my course/project name].
+
+### Local setup (macOS)
+
+- **Machine:** macOS 27.2.1 (Apple Silicon, `arm64`)
+- **Node:** `v26.13.1` (`.nvmrc` specifies `22`)
+- **Bun:** `1.4.5` (installed via `brew install oven-sh/bun/bun`)
+- **Python:** `3.11.18` (managed by `uv` `0.13.9` in `.venv`; `.python-version` specifies `3.11`)
+- **FFmpeg:** `9.1`
+
+Setup commands:
+```sh
+bun install
+bun run setup:api
+```
+
+Start the app:
+```sh
+bun run dev
+```
+
+Model/resource downloads:
+- Python/ML dependencies (PyTorch, MLX, WhisperX, etc.) were installed into `.venv` via `bun run setup:api`.
+- Speech models are downloaded on demand in the app's Model Manager (and cached outside the repository).
+
+### Changes in this fork
+
+- 
+
+Parts of this project were developed with AI assistance.
+
+---
+
 <div align="center">
   <h1><sub><img src="docs/logo.png" alt="" width="36" height="36" /></sub> VoiceStudio</h1>
   <p>
