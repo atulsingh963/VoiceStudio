@@ -1,6 +1,6 @@
 ## About this fork
 
-Based on [VoiceStudio](https://github.com/debpalash/VoiceStudio) by debpalash. Modified and extended for [my course/project name].
+Based on [VoiceStudio](https://github.com/debpalash/VoiceStudio) by debpalash. Modified and extended for a college project.
 
 ### Local setup (macOS)
 
